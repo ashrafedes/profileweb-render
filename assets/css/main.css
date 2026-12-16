@@ -1438,6 +1438,13 @@ html[dir="rtl"] .nav-dropdown {
   .nav-links.open .nav-dropdown a {
     padding: 0.6rem 1rem 0.6rem 1.75rem;
     white-space: normal;
+    color: rgba(255,255,255,0.85);
+  }
+
+  .nav-links.open .nav-dropdown a:hover,
+  .nav-links.open .nav-dropdown a.active {
+    color: #fff;
+    background: rgba(255,255,255,0.08);
   }
 
   html[dir="rtl"] .nav-links.open .nav-dropdown a {
