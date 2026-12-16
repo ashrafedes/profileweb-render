@@ -1371,8 +1371,23 @@ html[dir="rtl"] .nav-dropdown {
 @media (max-width: 768px) {
   :root { --nav-height: 60px; }
 
+  .ecms-nav .nav-inner { padding: 0 0.75rem; }
+  .nav-brand { min-width: 0; gap: 0.5rem; }
+  .nav-brand .brand-text { min-width: 0; }
+  .nav-brand .brand-title { display: none; }
+  .nav-brand .brand-name {
+    font-size: 0.85rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nav-actions { gap: 0.4rem; flex-shrink: 0; }
+  .btn-nav-cta { display: none; }
+  .btn-nav-search { display: none; }
+  .nav-hamburger { display: flex; flex-shrink: 0; }
+
   .nav-links { display: none; }
-  .nav-hamburger { display: flex; }
 
   .nav-links.open {
     display: flex;

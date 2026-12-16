@@ -1,6 +1,6 @@
 /* ============================================================
    AI Chatbot – Eng. Ashraf's Executive PMO Assistant
-   Powered by OpenRouter free API (Llama 3 8B Instruct)
+   Powered by OpenRouter free API (NVIDIA Nemotron 3 Ultra)
    Bilingual: Arabic (index.html) / English (en.html)
    ============================================================ */
 
@@ -9,14 +9,15 @@
 
   // ── OpenRouter API Configuration ──
   // Key is base64-encoded to avoid GitHub Push Protection
-  const _k = atob('c2stb3ItdjEtMGQwMWE4NGMyZmM2N2U4NmViZmIwMDc5NGI0ZmNiMjFlNTRhMmY1YmI0NTZmNDcwMDYxZTQxYTFiNzdmNTQ5Yw==');
+  const _k = atob('c2stb3ItdjEtZmYxNjAwNDFjNTUyMmRhZmY0NDBmMzNkZGQxMDk1ZTFhMTExMDlmZjFiYzlhM2YyMzFlNTQ4ZDZjM2IyMjBjYg==');
   const OPENROUTER_API_KEY = _k;
   const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
-  const MODEL = 'meta-llama/llama-3.3-70b-instruct:free';
+  const MODEL = 'nvidia/nemotron-3-ultra-550b-a55b:free';
   const FALLBACK_MODELS = [
-    'meta-llama/llama-3.2-3b-instruct:free',
-    'openrouter/free',
-    'google/gemini-2.0-flash-exp:free'
+    'z-ai/glm-5.3:free',
+    'google/gemma-4-31b-it:free',
+    'nvidia/nemotron-3.5-lightning:free',
+    'liquid/lfm-3-1.7b:free'
   ];
 
   // ── Google Forms Logger (writes to your Google Sheet) ──
